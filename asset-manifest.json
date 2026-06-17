@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.0112601e.css",
-    "main.js": "/static/js/main.c150edf2.js",
+    "main.css": "/static/css/main.340c9cea.css",
+    "main.js": "/static/js/main.43195568.js",
     "static/js/568.6373781e.chunk.js": "/static/js/568.6373781e.chunk.js",
     "static/media/stretch_tour.gif": "/static/media/stretch_tour.a25f2119f7dae0475e73.gif",
     "static/media/wheels_spinning.gif": "/static/media/wheels_spinning.3a7e30943c12404366c0.gif",
@@ -15,6 +15,7 @@
     "static/media/finished.png": "/static/media/finished.bd0dfdb48be9a8329dd1.png",
     "static/media/open_NUC.jpg": "/static/media/open_NUC.cc2bf13821929d0acb27.jpg",
     "static/media/batteries.jpg": "/static/media/batteries.dd1423c2b1b88a341ee1.jpg",
+    "static/media/leader-follower.png": "/static/media/leader-follower.78348d1ccebcfc031a32.png",
     "static/media/NUC_replaced.jpg": "/static/media/NUC_replaced.b3341f43600898c5fff8.jpg",
     "static/media/batteries_close.jpg": "/static/media/batteries_close.64399bd20840c1f22c3a.jpg",
     "static/media/theremin_circuitry.jpg": "/static/media/theremin_circuitry.cc12a5512944da522b8b.jpg",
@@ -61,12 +62,12 @@
     "static/media/map.png": "/static/media/map.a66f788075936ead2ba3.png",
     "static/media/RPI_Logo_Binary_White.png": "/static/media/RPI_Logo_Binary_White.92df1258eb033f33745c.png",
     "index.html": "/index.html",
-    "main.0112601e.css.map": "/static/css/main.0112601e.css.map",
-    "main.c150edf2.js.map": "/static/js/main.c150edf2.js.map",
+    "main.340c9cea.css.map": "/static/css/main.340c9cea.css.map",
+    "main.43195568.js.map": "/static/js/main.43195568.js.map",
     "568.6373781e.chunk.js.map": "/static/js/568.6373781e.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.0112601e.css",
-    "static/js/main.c150edf2.js"
+    "static/css/main.340c9cea.css",
+    "static/js/main.43195568.js"
   ]
 }
