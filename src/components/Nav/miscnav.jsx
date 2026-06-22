@@ -4,8 +4,9 @@ import "./nav.css"
 
 const MiscNav = () => {
     return <div id="nav">
-        {NavButton("scrabble", "scrabble score keeper")}
-        {NavButton("binary", "RPI logo binary encoder")}
+        <NavButton link="scrabble" label="Scrabble score keeper" />
+        <NavButton link="binary" label="RPI logo binary encoder" />
+        <NavButton link="alex" label="Alex" />
     </div>;
 }
 

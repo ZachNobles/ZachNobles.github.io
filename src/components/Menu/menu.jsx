@@ -66,6 +66,8 @@ function Menu() {
         window.dispatchEvent(new Event("accentColorChanged"));
     }, [checked, accentColor]);
 
+    var reset_button_rotation = -720;
+
     const resetToDefault = () => {
         document.documentElement.style.removeProperty("--accent");
 
@@ -109,7 +111,7 @@ function Menu() {
                 <div>
                     Accent Color
                     <Tooltip title="reset to original" placement="right">
-                        <IconButton onClick={resetToDefault} className="generic-icon-button" size="large"><RestartAltIcon /></IconButton>
+                        <IconButton onClick={resetToDefault} className="generic-icon-button" id="accent-reset-button" size="large"><RestartAltIcon /></IconButton>
                     </Tooltip>
                 </div>
                 <div style={{width: "100%"}}>

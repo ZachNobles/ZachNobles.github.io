@@ -21,10 +21,14 @@
 
     z-index: 1;
     text-decoration: none;
+    overflow: hidden !important;
+
+    transition: scale 0.1s cubic-bezier(0.18, 0.9, 0.5, 1.8);
 }
 
 .buttonBackground {
     min-width: calc(30vw - 4px);
+    max-width: calc(30vw - 4px);
     height: calc(18vh - 4px);
     display: flex;
     justify-content: center;
@@ -36,4 +40,33 @@
     font-size: 1.5rem;
 
     z-index: 2;
+    overflow: hidden !important;
+}
+
+.nav-button-background-text {
+    transition: 0.3s;
+    position: relative;
+    font-size: 10vw;
+    font-weight: 1000;
+    letter-spacing: 0.05em;
+    white-space: nowrap;
+    pointer-events: none;
+    user-select: none;
+    line-height: 1;
+    opacity: 0;
+    color: var(--accent);
+    filter: blur(4px);
+}
+
+/* .NavButton:hover .nav-button-background-text {
+    opacity: 0.1;
+} */
+
+.NavButton:hover {
+    scale: 1.02;
+}
+
+.nav-button-label {
+    position: absolute;
+    z-index: 4;
 }

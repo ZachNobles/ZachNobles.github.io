@@ -209,9 +209,25 @@ body {
                     supported by Chrome, Edge, Opera and Firefox */
 }
 
+.MuiDrawer-paper {
+  background: var(--drawer-background-color) !important;
+  border-top-right-radius: 2rem;
+  border-bottom-right-radius: 2rem;
+}
+
 #projects-menu {
-  background-color: var(--drawer-background-color);
+  background: var(--drawer-background-color);
+  background: linear-gradient(
+    135deg,
+    var(--drawer-background-color),
+    rgb(from var(--accent) r g b / 0.1)
+  );
   color: var(--drawer-text-color);
+
+  border-radius: inherit;
+  box-shadow: inset 0 0 10px var(--accent);
+  margin-left: -10px;
+  padding-left: 10px;
 }
 
 .drawer {

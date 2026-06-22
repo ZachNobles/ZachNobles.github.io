@@ -9,7 +9,9 @@ export function scroll(event) {
             if (index < iterations * 0.6) {
                 return event.target.dataset.text[index];
             } else if (letter === " ") {
-                return " "
+                return " ";
+            } else if (letter === "-") {
+                return "-";
             }
             return alphabet[Math.floor(Math.random() * 41)];
         }).join("")

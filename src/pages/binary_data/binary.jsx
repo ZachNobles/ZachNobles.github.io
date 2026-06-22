@@ -326,7 +326,8 @@ const Binary = () => {
     }, [inputText, imageLoaded]);
 
     return (
-        <div className="geometric" style={{ 
+        <div className="geometric" style={{
+            width: "100vw",
             minHeight: "100vh", 
             position: "relative",
         }}>

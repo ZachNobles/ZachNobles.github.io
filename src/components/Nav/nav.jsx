@@ -4,9 +4,9 @@ import "./nav.css"
 
 const Nav = () => {
     return <div id="nav">
-        {NavButton("projects", "Projects")}
-        {NavButton("about", "About")}
-        {NavButton("miscellaneous", "Misc.")}
+        <NavButton link="projects" label="Projects" />
+        <NavButton link="about" label="About" />
+        <NavButton link="miscellaneous" label="Misc." />
     </div>;
 }
 

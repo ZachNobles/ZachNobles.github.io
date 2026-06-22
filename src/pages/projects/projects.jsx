@@ -10,6 +10,7 @@ import ResearchProject from './individual-projects/stretch.jsx';
 import MPSProject from "./individual-projects/theremin.jsx";
 import CircuitsProject from './individual-projects/circuits.jsx';
 import DeepLearningProjects from './individual-projects/deep_learning.jsx';
+import Robotics2project from './individual-projects/robotics2.jsx';
 
 function TemporaryDrawer() {
     const [open, setOpen] = React.useState(false);
@@ -20,13 +21,14 @@ function TemporaryDrawer() {
 
     const DrawerList = (
         <div id="projects-menu" style={{width: "30vh", height: "inherit"}}>
-            <div style={{margin: "2rem", display: "flex", flexDirection: "column", gap: "1rem"}}>
-                <a className="projects-menu-link" href="#robotics I project" onClick={toggleDrawer(false)}>Robotics I Project</a>
+            <div style={{margin: "2rem", display: "flex", flexDirection: "column", gap: "1.5rem"}}>
+                <a className="projects-menu-link" href="#robotics I project" onClick={toggleDrawer(false)}>Block Stacking Robot</a>
                 <a className="projects-menu-link" href="#microcontroller car" onClick={toggleDrawer(false)}>Microcontroller Car</a>
                 <a className="projects-menu-link" href="#deep-learning" onClick={toggleDrawer(false)}>Various AI Models</a>
                 <a className="projects-menu-link" href="#air pressure monitor" onClick={toggleDrawer(false)}>Air Pressure Monitor</a>
                 <a className="projects-menu-link" href="#greeter robot" onClick={toggleDrawer(false)}>Greeter Robot</a>
                 <a className="projects-menu-link" href="#theremin" onClick={toggleDrawer(false)}>Theremin</a>
+                <a className="projects-menu-link" href="#leader-follower-robots" onClick={toggleDrawer(false)}>Leader-Follower Robots</a>
             </div>
         </div>
     );
@@ -91,6 +93,12 @@ const Projects = () => {
         <MPSProject />
         <div className="gap" style={{height:"2vh"}}></div>
         <Divider flexItem className="divider" style={{width: "inherit"}}/>
+        <div className="gap" style={{height:"2vh"}}></div>
+
+        <Robotics2project />
+        <div className="gap" style={{height:"2vh"}}></div>
+        <Divider flexItem className="divider" style={{width: "inherit"}}/>
+        <div className="gap" style={{height:"2vh"}}></div>
 
         <div className="projects-container exo" style={{textAlign:"center"}}><div className="pboth">more projects to come, but it takes me a while to track down all the images and write descriptions</div></div>
         <div className="gap" style={{height: "10vh"}}></div>

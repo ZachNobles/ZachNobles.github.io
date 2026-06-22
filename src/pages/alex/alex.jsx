@@ -8,6 +8,11 @@ const Alex = () => {
         <Tooltip title="home" placement="right" style={{position: "absolute", left: "0", top: "0"}}>
             <IconButton href="/" aria-label="home" size="large" className="home-button"><HomeIcon /></IconButton>
         </Tooltip>
+
+        <div className="glyph secondary" style={{fontSize: "3rem", textAlign: "center", marginTop: "2rem", position: "absolute", top: "0vh"}}>
+            alex
+        </div>
+
         <p style={{fontSize: "1.2rem"}}>
         Alex is one of the coolest people around, and it's easy to see why. For starters, he's got this natural charisma that makes everyone feel at ease in his presence. Whether he's at a family gathering, hanging out with friends, or meeting new people, Alex has this effortless way of striking up conversations and making genuine connections. His sense of humor is infectious—he knows exactly how to crack a joke that'll get everyone laughing, but he also knows when to keep things serious and dive into deeper conversations. That perfect balance between being fun-loving and thoughtful is part of what makes him so cool.
 
