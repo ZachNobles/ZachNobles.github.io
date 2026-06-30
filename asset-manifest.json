@@ -1,12 +1,13 @@
 {
   "files": {
-    "main.css": "/static/css/main.340c9cea.css",
-    "main.js": "/static/js/main.46b841b2.js",
+    "main.css": "/static/css/main.051038e1.css",
+    "main.js": "/static/js/main.89c0cd88.js",
     "static/js/568.6373781e.chunk.js": "/static/js/568.6373781e.chunk.js",
     "static/media/rosmaster.png": "/static/media/rosmaster.e2b6c90ba83375a589f9.png",
     "static/media/stretch_tour.gif": "/static/media/stretch_tour.a25f2119f7dae0475e73.gif",
     "static/media/wheels_spinning.gif": "/static/media/wheels_spinning.3a7e30943c12404366c0.gif",
     "static/media/leader_follower_demo.mp4": "/static/media/leader_follower_demo.d3b55eafc3e354e2f79e.mp4",
+    "static/media/rpi_200.jpg": "/static/media/rpi_200.5dade7c8db5303a36971.jpg",
     "static/media/dofbot_with_blocks.png": "/static/media/dofbot_with_blocks.c9c6a59d86abe3b8b063.png",
     "static/media/NUC_motherboard_closer.jpg": "/static/media/NUC_motherboard_closer.2e6dff48f5de2fd589b7.jpg",
     "static/media/new_NUC.jpg": "/static/media/new_NUC.449a94fe24d304754d4b.jpg",
@@ -20,10 +21,13 @@
     "static/media/leader-follower.png": "/static/media/leader-follower.78348d1ccebcfc031a32.png",
     "static/media/NUC_replaced.jpg": "/static/media/NUC_replaced.b3341f43600898c5fff8.jpg",
     "static/media/batteries_close.jpg": "/static/media/batteries_close.64399bd20840c1f22c3a.jpg",
-    "static/media/theremin_circuitry.jpg": "/static/media/theremin_circuitry.cc12a5512944da522b8b.jpg",
+    "static/media/scrabble.jpg": "/static/media/scrabble.7a363c8541cf1fc2eeba.jpg",
+    "static/media/theremin_circuitry.jpg": "/static/media/theremin_circuitry.11cea2b11b01c62b8152.jpg",
     "static/media/beep beep.png": "/static/media/beep beep.782c669324194e3f043a.png",
     "static/media/theremin.jpg": "/static/media/theremin.a0890c180bc94b7c9cfb.jpg",
+    "static/media/guitar.jpg": "/static/media/guitar.3e25c164706290859d44.jpg",
     "static/media/cifar-10.png": "/static/media/cifar-10.481bb8dc692844f034c7.png",
+    "static/media/soup.png": "/static/media/soup.8f82322756f80a5378a1.png",
     "static/media/theremin.mp4": "/static/media/theremin.57f26079fa007ba12e72.mp4",
     "static/media/blocks_final.png": "/static/media/blocks_final.92a50a7517fe8900cad4.png",
     "static/media/dofbot_fk.png": "/static/media/dofbot_fk.4890b5701412e06cd119.png",
@@ -35,6 +39,7 @@
     "static/media/rectifier.png": "/static/media/rectifier.5d59b54934b5e2b4640e.png",
     "static/media/blocks8.png": "/static/media/blocks8.38a7b288e3417b0fdb80.png",
     "static/media/blocks7.png": "/static/media/blocks7.188a6710592fffe69067.png",
+    "static/media/alex.jpg": "/static/media/alex.06f4f6c2d3a222cc064b.jpg",
     "static/media/filter.jpg": "/static/media/filter.e25d39225439ec3b0fc8.jpg",
     "static/media/me.jpg": "/static/media/me.c7c37d55180eb7c34aa5.jpg",
     "static/media/stretch.png": "/static/media/stretch.75893825bf018b058295.png",
@@ -68,12 +73,12 @@
     "static/media/map.png": "/static/media/map.a66f788075936ead2ba3.png",
     "static/media/RPI_Logo_Binary_White.png": "/static/media/RPI_Logo_Binary_White.92df1258eb033f33745c.png",
     "index.html": "/index.html",
-    "main.340c9cea.css.map": "/static/css/main.340c9cea.css.map",
-    "main.46b841b2.js.map": "/static/js/main.46b841b2.js.map",
+    "main.051038e1.css.map": "/static/css/main.051038e1.css.map",
+    "main.89c0cd88.js.map": "/static/js/main.89c0cd88.js.map",
     "568.6373781e.chunk.js.map": "/static/js/568.6373781e.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.340c9cea.css",
-    "static/js/main.46b841b2.js"
+    "static/css/main.051038e1.css",
+    "static/js/main.89c0cd88.js"
   ]
 }
