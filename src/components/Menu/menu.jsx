@@ -66,7 +66,6 @@ function Menu() {
         window.dispatchEvent(new Event("accentColorChanged"));
     }, [checked, accentColor]);
 
-    var reset_button_rotation = -720;
 
     const resetToDefault = () => {
         document.documentElement.style.removeProperty("--accent");

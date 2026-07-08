@@ -7,7 +7,7 @@ import Background from "../components/Art/background"
 
 
 const Home = () => {
-    return <div>
+    return <div style={{overflow: "hidden", width: "100vw", height: "100vh"}}>
         <Background />
         <Menu />
         <Header /> 

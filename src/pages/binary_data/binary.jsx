@@ -374,8 +374,8 @@ const Binary = () => {
                         outline: "none",
                         transition: "border-color 0.2s ease"
                     }}
-                    onFocus={(e) => e.target.style.borderColor = "#6a19d5"}
-                    onBlur={(e) => e.target.style.borderColor = "#c0c0c0"}
+                    onFocus={(e) => e.target.style.borderColor = "var(--accent)"}
+                    onBlur={(e) => e.target.style.borderColor = "var(--accent2)"}
                 />
 
                 <div style={{

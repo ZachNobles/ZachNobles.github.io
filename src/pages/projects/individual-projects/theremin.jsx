@@ -38,12 +38,12 @@ const MPSProject = () => {
         <div className="gap"></div>
 
         <div className="projects-container">
-            <div className="pleft pimg-container">
+            <div className="pboth pimg-container">
                 <img className="pimg" src={theremin_circuitry} alt="various breadboards, two microcontrollers, a speaker, and a bunch of wires" style={{height: "30rem", marginRight: "1vw"}}></img>
-            </div>
-            <div className="pright pimg-container">
                 <img className="pimg" src={theremin} alt="a homemade theremin in a cardboard box" style={{maxHeight: "30rem", aspectRatio: "initial"}}></img>
             </div>
+
+
         </div>
 
         <div className="gap"></div>

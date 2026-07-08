@@ -5,7 +5,7 @@ import MiscNav from '../../components/Nav/miscnav';
 import "./miscellaneous.css"
 
 const Miscellaneous = () => {
-    return <div className="geometric">
+    return <div className="geometric" style={{overflow: "hidden", width: "100vw", height: "100vh"}}>
         <Tooltip title="home" placement="right" style={{position: "absolute", left: "0", top: "0"}}>
             <IconButton href="/" aria-label="home" size="large" className="home-button"><HomeIcon /></IconButton>
         </Tooltip>
