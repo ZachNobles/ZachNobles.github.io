@@ -31,8 +31,10 @@ const About = () => {
 
             <div id="skills">
                 <p className="glyph">skills</p>
+                ROS2, RVIZ, Gazebo<br/>
+                robot kinematics<br/>
                 Python, Java, C++, C<br/>
-                HTML, CSS, Javascript, Typescript, React<br/>
+                HTML, CSS, Javascript, React<br/>
                 data structures and algorithms<br/>
                 Git and GitHub<br/>
                 OpenCV<br/>
@@ -40,9 +42,7 @@ const About = () => {
                 LTSpice & circuit design<br/>
                 embedded systems<br/>
                 STM32 microcontrollers<br/>
-                computer aided design, Fusion 360, Siemens NX<br/>
-                ROS2, RVIZ, Gazebo<br/>
-                robot kinematics
+                computer aided design, Fusion 360, Siemens NX
             </div>
 
             <div id="about-website">
