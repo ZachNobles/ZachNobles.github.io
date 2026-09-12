@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.051038e1.css",
-    "main.js": "/static/js/main.3ad1fbab.js",
+    "main.js": "/static/js/main.0a30d7fe.js",
     "static/js/568.6373781e.chunk.js": "/static/js/568.6373781e.chunk.js",
     "static/media/rosmaster.png": "/static/media/rosmaster.e2b6c90ba83375a589f9.png",
     "static/media/stretch_tour.gif": "/static/media/stretch_tour.a25f2119f7dae0475e73.gif",
@@ -15,6 +15,7 @@
     "static/media/full_circuit.png": "/static/media/full_circuit.0dbc794bbe0faf3a0755.png",
     "static/media/compass_still.png": "/static/media/compass_still.fcda860fc117739e4fc1.png",
     "static/media/NUC_replacement.png": "/static/media/NUC_replacement.f24a2bf50988e0db43b9.png",
+    "static/media/me_2.jpg": "/static/media/me_2.6a4208a680e697d2fdcf.jpg",
     "static/media/finished.png": "/static/media/finished.bd0dfdb48be9a8329dd1.png",
     "static/media/open_NUC.jpg": "/static/media/open_NUC.cc2bf13821929d0acb27.jpg",
     "static/media/batteries.jpg": "/static/media/batteries.dd1423c2b1b88a341ee1.jpg",
@@ -41,7 +42,6 @@
     "static/media/blocks7.png": "/static/media/blocks7.188a6710592fffe69067.png",
     "static/media/alex.jpg": "/static/media/alex.06f4f6c2d3a222cc064b.jpg",
     "static/media/filter.jpg": "/static/media/filter.e25d39225439ec3b0fc8.jpg",
-    "static/media/me.jpg": "/static/media/me.c7c37d55180eb7c34aa5.jpg",
     "static/media/stretch.png": "/static/media/stretch.75893825bf018b058295.png",
     "static/media/capacitive_sensor.jpg": "/static/media/capacitive_sensor.0006aceac778bc074c15.jpg",
     "static/media/transformer.jpg": "/static/media/transformer.5b43bbba2c3fc9b1af88.jpg",
@@ -74,11 +74,11 @@
     "static/media/RPI_Logo_Binary_White.png": "/static/media/RPI_Logo_Binary_White.92df1258eb033f33745c.png",
     "index.html": "/index.html",
     "main.051038e1.css.map": "/static/css/main.051038e1.css.map",
-    "main.3ad1fbab.js.map": "/static/js/main.3ad1fbab.js.map",
+    "main.0a30d7fe.js.map": "/static/js/main.0a30d7fe.js.map",
     "568.6373781e.chunk.js.map": "/static/js/568.6373781e.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.051038e1.css",
-    "static/js/main.3ad1fbab.js"
+    "static/js/main.0a30d7fe.js"
   ]
 }
