@@ -4,6 +4,8 @@ import { IconButton, Tooltip, Divider, Drawer } from '@mui/material';
 import HomeIcon from '@mui/icons-material/Home';
 import TimelineIcon from '@mui/icons-material/Timeline';
 
+import Gear from "../../components/Misc/single_gear.jsx"
+
 import RoboticsProject from "./individual-projects/robotics1.jsx";
 import EmbeddedProject from './individual-projects/embedded.jsx';
 import ResearchProject from './individual-projects/stretch.jsx';
@@ -55,6 +57,8 @@ const Projects = () => {
             </Tooltip>
 
             <TemporaryDrawer />
+
+            {Gear(5, 8, 99, 1, "scroll-gear", 0, 1.5)}
 
             <div className="projects-container">
                 <p className="glyph pboth pointer no-highlight" id="projects-header" data-text="projects" onMouseDown={headerLoad}

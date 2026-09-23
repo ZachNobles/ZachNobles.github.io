@@ -105,7 +105,6 @@ const placeGear = (gear_list, rng, target_gear, parent_gear, className) => {
     let roll = rng();
     let n = 0;
     target_gear.angle = Math.round(roll * 24) * -15;
-    console.log(`trying to place gear ${target_gear.id} as child of ${parent_gear.id}`);
     const [x, y] = gearCoordinates(parent_gear.r, target_gear.r, parent_gear.x, parent_gear.y, target_gear.angle);
     target_gear.x = x; target_gear.y = y;
     while ( anyConflicts(target_gear, gear_list, parent_gear.id) ) {
@@ -113,11 +112,9 @@ const placeGear = (gear_list, rng, target_gear, parent_gear, className) => {
         [target_gear.x, target_gear.y] = gearCoordinates(parent_gear.r, target_gear.r, parent_gear.x, parent_gear.y, target_gear.angle);
         n++; if (n > 25) break;
     }
-    console.log(`parent ${parent_gear.id} at ${parent_gear.x}, ${parent_gear.y}\nchild ${target_gear.id} at ${target_gear.x}, ${target_gear.y} with angle ${target_gear.angle} after ${n} iterations`)
     if (n < 25) {
         let rotation = wrap(baseRotation(parent_gear.baseRotation, target_gear.angle, parent_gear.teeth, target_gear.teeth));
         target_gear.baseRotation += rotation;
-        console.log(`calculated base rotation of ${target_gear.baseRotation}`)
         target_gear.object = gear(target_gear.r, target_gear.teeth, target_gear.x, target_gear.y, className, target_gear.baseRotation);
         gear_list.push(target_gear);
     }

@@ -32,17 +32,18 @@ const About = () => {
             <div id="skills">
                 <p className="glyph">skills</p>
                 ROS2, RVIZ, Gazebo<br/>
-                robot kinematics<br/>
-                Python, Java, C++, C<br/>
-                HTML, CSS, Javascript, React<br/>
-                data structures and algorithms<br/>
-                Git and GitHub<br/>
+                robot kinematics, path planning<br/>
+                Python, Java, C, C++<br/>
                 OpenCV<br/>
+                PyTorch, deep learning<br />
                 MATLAB<br/>
+                Git<br/>
                 LTSpice & circuit design<br/>
                 embedded systems<br/>
                 STM32 microcontrollers<br/>
-                computer aided design, Fusion 360, Siemens NX
+                computer aided design, Fusion 360, Siemens NX<br/>
+                data structures and algorithms<br/>
+                HTML, CSS, Javascript<br/>
             </div>
 
             <div id="about-website">

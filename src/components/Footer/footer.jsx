@@ -23,7 +23,7 @@ const Footer = () => {
                 <MailOutlineIcon fontSize="large"/>
             </a>
         </Tooltip>
-        <p className="glyph" style={{ position: "absolute", right: "1vw", bottom: "0vh", fontSize: "0.5rem" }}>v{pkg.version}</p>
+        <p className="glyph version-number" style={{ position: "absolute", right: "1vw", bottom: "0", fontSize: "0.5rem" }}>v{pkg.version}</p>
     </div>;
 }
 

@@ -120,3 +120,22 @@ body:has(#projects-main-container) {
 .projects-menu-link:hover {
     translate: 15px;
 }
+
+.scroll-gear {
+    position: fixed !important;
+    opacity: 0.3;
+
+    animation: scroll-gear-rotate linear;
+    animation-timeline: scroll(root block); 
+}
+
+@media (max-aspect-ratio: 1/1) {
+    .scroll-gear {
+        visibility: hidden;
+    }
+}
+
+@keyframes scroll-gear-rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(180deg); }
+}
