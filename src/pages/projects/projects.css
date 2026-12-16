@@ -136,6 +136,13 @@ body:has(#projects-main-container) {
 }
 
 @keyframes scroll-gear-rotate {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(180deg); }
+    from { transform: rotate(0deg); }
+    to { transform: rotate(180deg); }
+}
+
+#segway-fbd {
+    mask: url("individual-projects/images/segway_diagram.svg") no-repeat center / contain;
+    -webkit-mask: url("individual-projects/images/segway_diagram.svg") no-repeat center / contain;
+    fill: var(--text-color);
+    background-color: var(--text-color);
 }

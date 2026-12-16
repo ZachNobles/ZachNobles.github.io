@@ -1,0 +1,5 @@
+var body1 = "Mechatronics is a field that integrates mechanical, electrical, and computer engineering to create intelligent systems. For this project, we modeled this segway as a pendulum and wheel system and designed a control system with feedback loops to maintain balance. We implemented the system on an arduino microcontroller, using Simulink to simulate and test the control algorithms."
+var body2 = "We started by defining a physical model of the system using conservation of motion principles and simulated it in MATLAB to ensure that it was correct."
+var body3 = "We then designed a full-state feedback controller using linear-quadratic regulator to place the poles of the system in a stable configuration. We tested the controller on linear and nonlinear simulations of the system to check that it was stable and then implemented it on hardware. The arduino was able to monitor its angle and position using its onboard gyroscope and the wheel's encoders, allowing it to adjust the voltage to the motors to maintain balance."
+
+export { body1, body2, body3 }

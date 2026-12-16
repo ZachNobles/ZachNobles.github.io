@@ -11,13 +11,13 @@ import capacitive_sensor from "./images/capacitive_sensor.jpg"
 const MPSProject = () => {
     return <div>
         <div className="projects-container">
-            <div className="pleft">
+            <div className="pleft pimg-container"><video className="pimg" src={theremin_video} alt="a homemade theremin in a cardboard box being played" controls></video></div>
+            <div className="pright">
                 <div className="glyph ptitle no-highlight pointer" data-text="theremin" id="theremin" onClick={scroll}>theremin</div>
                 <div className="glyph psubtitle">class project, microprocessor systems - fall 2025</div>
                 <Divider variant="middle" flexItem className="pdivider" style={{backgroundColor: "#8bfe80"}}></Divider>
                 <div className="geometric pbody">{body1}</div>
             </div>
-            <div className="pright pimg-container"><video className="pimg" src={theremin_video} alt="a homemade theremin in a cardboard box being played" controls></video></div>
         </div>
 
         <div className="gap"></div>

@@ -21,13 +21,13 @@ import bleu_scores from "./images/bleu_scores.png"
 const DeepLearningProjects = () => {
     return <div>
         <div className="projects-container">
-            <div className="pleft pimg-container"><img className="pimg" src={weights} alt="a color-coded graph of weights for a neural network"></img></div>
-            <div className="pright">
+            <div className="pleft">
                 <div className="glyph ptitle no-highlight pointer" id="deep-learning" data-text="various ai models" onClick={scroll}>various ai models</div>
                 <div className="glyph psubtitle">class project, intro to deep learning - spring 2025</div>
                 <Divider variant="middle" flexItem className="pdivider" style={{backgroundColor: "#80febd"}}></Divider>
                 <div className="geometric pbody">{body1}<br/><br/>{body2}</div>
             </div>
+            <div className="pright pimg-container"><img className="pimg" src={weights} alt="a color-coded graph of weights for a neural network"></img></div>
         </div>
 
         <div className="projects-container pboth">

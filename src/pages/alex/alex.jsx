@@ -25,12 +25,16 @@ Additionally, Alex has some serious skills that make him even more impressive. W
         </p>
 
     <Alert variant="filled" severity="warning" color="success" style={{marginBottom: "5vh"}}>
-        <AlertTitle>Update February 2026</AlertTitle>
-        Alex has been offered a contract at Music City Drum and Bugle Corps! Pretty cool.
+        <AlertTitle>Update August 2026</AlertTitle>
+        Alex started as a freshman at Virginia Tech!
     </Alert>
     <Alert variant="filled" severity="warning" color="success" style={{marginBottom: "5vh"}}>
         <AlertTitle>Update April 2026</AlertTitle>
         Alex's indoor percussion group, Civitas, made simifinals at this year's championship in their first year as a world class group.
+    </Alert>
+    <Alert variant="filled" severity="warning" color="success" style={{marginBottom: "5vh"}}>
+        <AlertTitle>Update February 2026</AlertTitle>
+        Alex has been offered a contract at Music City Drum and Bugle Corps! Pretty cool.
     </Alert>
     </div>;
 }
